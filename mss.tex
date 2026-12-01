@@ -9,7 +9,7 @@
 
 \newcommand{\authorname}{Philip Monk}
 \newcommand{\authorpatp}{\patp{wicdev-wisryt}}
-\newcommand{\affiliation}{Tlon Corporation}
+\newcommand{\affiliation}{Essential AI}
 
 %  Make first page footer:
 \fancypagestyle{firststyle}{%
@@ -40,7 +40,7 @@
 \thispagestyle{firststyle}
 
 \begin{abstract}
-  The Urbit precepts are a set of technical maxims to scope Urbit's approach to engineering:  general and specific design principles, the attitude and theory of coding, and what makes software ``real.''  They are accompanied by a sort of gemara to justify them, not as arguments that this is precisely the right set of precepts but as evidence that it is a coherent one.  This historical document was published on the Urbit Blog in two parts on 17 March 2020, ``Precepts'' and ``Precepts:  Discussion'',\nocite{Monk2020Precepts,Monk2020Discussion} and is reproduced here as a more permanent record.  Some details of the Urbit system have changed since the original publication, and these may generally be considered an aspirational rather than normative guide.
+  The Urbit precepts are a set of technical maxims to scope Urbit's approach to engineering:  general and specific design principles, the attitude and theory of coding, and what makes software ``real.''  They are accompanied by a sort of gemara to justify them, not as arguments that this is precisely the right set of precepts but as evidence that it is a coherent one.  This historical document was published on the Urbit Blog in two parts on 17 March 2020, ``Precepts'' and ``Precepts:  Discussion'',\nocite{Monk2020Precepts,Monk2020Discussion} and is reproduced here as a more permanent record.  Phil Monk was \textsc{cto} of Tlon Corporation at the time and wrote this in consultation with Urbit core developers.  Some details of the Urbit system have changed since the original publication, and these may generally be considered an aspirational rather than normative guide.
 \end{abstract}
 
 % We will adjust page numbering in final editing.
@@ -383,7 +383,7 @@ This isn't the only duality that depends on the layer of the stack. The most imp
 
 If mathematicians can do that, there's no reason programmers shouldn't be able to do it as well. Sure, programmers have to deal with some performance considerations that mathematicians can elide, but that's rarely the reason abstractions leak. They leak most often because the creators are lazy or sloppy. If your abstraction leaks, find a way to either plug the leak or reframe the abstraction to incorporate the ``leak'' in a coherent way. It's not a leak if it's part of the spec. I call this ``turning leaks into decorative fountains''.
 
-\subsubsection{Conceptual clarity}
+\subsubsection{Conceptual Clarity}
 
 \begin{enumerate}[label=\textbf{A\arabic*.},start=6,leftmargin=*,labelindent=0pt,widest=99,align=left,itemsep=0.0ex]
 \item Represent your data as closely as possible to the essential structure of the problem.
@@ -452,7 +452,7 @@ This is another reason it's important to have simple and accurate correctness cl
 
 \noindent A program should be responsible for its own guarantees, though it must rely on other programs to maintain their guarantees. You should avoid guarantees that unduly couple separate programs. Any guarantee that references state in more than one program is suspect.
 
-\subsubsection{State management}
+\subsubsection{State Management}
 
 \begin{enumerate}[label=\textbf{A\arabic*.},start=1,leftmargin=*,labelindent=0pt,widest=99,align=left,itemsep=0.0ex]
 \item Data is better than code
@@ -481,7 +481,7 @@ Of course, we can't always use data, precisely because it's smaller than code. A
 
 A note on laziness: lazily defined data occupies a middle ground. It's harder to reason about than strict data, but you get a lot more guarantees with it. It's probably not worth using as your basic substrate, but it makes some things easy to reason about.
 
-\subsubsection[\textsc{cqrs}/pubsub]{CQRS/pubsub}
+\subsubsection[\textsc{cqrs}/Pubsub]{CQRS/Pubsub}
 
 \begin{enumerate}[label=\textbf{A\arabic*.},start=2,leftmargin=*,labelindent=0pt,widest=99,align=left,itemsep=0.0ex]
 \item Everything should be {\sc cqrs}.
@@ -740,7 +740,7 @@ In return, we get the advantage that we can treat a text file as having a more c
 
 These are theoretical concerns---the real answer is that it's the way it's always been done, and deviating from that without a good reason is asking for trouble.
 
-\subsubsection{Names and comments}
+\subsubsection{Names and Comments}
 
 \begin{enumerate}[label=\textbf{E\arabic*.},start=4,leftmargin=*,labelindent=0pt,widest=99,align=left,itemsep=0.0ex]
 \item One block comment is better than interleaved comments on every line.
